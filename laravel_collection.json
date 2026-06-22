@@ -1,0 +1,132 @@
+{
+	"info": {
+		"name": "Job Offers API - Laravel",
+		"description": "Колекція ендпоінтів для керування вакансіями на фреймворку Laravel 11",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Jobs (Laravel)",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Job (Laravel)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Junior PHP Developer (Laravel)\",\n    \"description\": \"Розробка бекенду на Laravel 11\",\n    \"company\": \"Zhytomyr Tech Team\"\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Job By ID (Laravel)",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs/1",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs", "1"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Job Partial (Laravel)",
+			"request": {
+				"method": "PATCH",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Middle Laravel Developer\",\n    \"company\": \"Zhytomyr Tech Enterprise\"\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs/1",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs", "1"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Job (Laravel)",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs/1",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs", "1"]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,104 @@
+{
+	"info": {
+		"name": "Job Offers API - Symfony",
+		"description": "Колекція ендпоінтів для розробки та тестування CRUD операцій на Symfony (SQLite DB)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Jobs (Symfony)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Job (Symfony)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Junior Symfony Developer\",\n    \"description\": \"Розробка REST API додатків на Symfony за допомогою Doctrine ORM\",\n    \"company\": \"Zhytomyr Dev Team\"\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Job By ID (Symfony)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs/1",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs", "1"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Job Partial (Symfony)",
+			"request": {
+				"method": "PATCH",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Middle+ Symfony Developer\",\n    \"company\": \"Zhytomyr Global Soft\"\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs/1",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs", "1"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Job (Symfony)",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/jobs/1",
+					"protocol": "http",
+					"host": ["127.0.0.1"],
+					"port": "8000",
+					"path": ["api", "jobs", "1"]
+				}
+			},
+			"response": []
+		}
+	]
+}
